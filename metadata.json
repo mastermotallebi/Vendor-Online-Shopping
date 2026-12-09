@@ -1,0 +1,8 @@
+{
+  "name": "وندور آنلاین شاپ",
+  "description": "پیش‌نمایش فروشگاه اینترنتی وندور آنلاین شاپ— ثبت سفارش و خرید آنلاین محصولات برندهای خارجی از ترکیه",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

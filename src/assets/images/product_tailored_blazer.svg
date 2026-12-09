@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F5F6F8"/>
+  <ellipse cx="200" cy="350" rx="102" ry="14" fill="#CBD5E1" fill-opacity="0.55"/>
+  <!-- Suit jacket body -->
+  <path d="M152 84L92 114L68 258L108 266L126 168V322C126 328 131 334 138 334H262C269 334 274 328 274 322V168L292 266L332 258L308 114L248 84H152Z" fill="#1E293B"/>
+  <!-- Inner white shirt V -->
+  <path d="M168 84L200 184L232 84H168Z" fill="#FFFFFF"/>
+  <!-- Lapels -->
+  <path d="M168 84L146 130L166 144L154 164L200 206L168 84Z" fill="#0F172A"/>
+  <path d="M232 84L254 130L234 144L246 164L200 206L232 84Z" fill="#0F172A"/>
+  <!-- Pocket square & welt pockets -->
+  <path d="M228 168H256L250 156L228 168Z" fill="#BE123C"/>
+  <rect x="142" y="236" width="38" height="6" rx="3" fill="#0F172A"/>
+  <rect x="220" y="236" width="38" height="6" rx="3" fill="#0F172A"/>
+  <!-- Buttons -->
+  <circle cx="200" cy="224" r="5" fill="#0F172A" stroke="#475569" stroke-width="1.5"/>
+  <circle cx="200" cy="254" r="5" fill="#0F172A" stroke="#475569" stroke-width="1.5"/>
+</svg>

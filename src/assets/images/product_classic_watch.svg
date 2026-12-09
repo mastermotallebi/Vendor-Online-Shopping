@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F5F6F8"/>
+  <ellipse cx="200" cy="354" rx="74" ry="12" fill="#CBD5E1" fill-opacity="0.55"/>
+  <!-- Top & bottom leather straps -->
+  <rect x="164" y="48" width="72" height="96" rx="14" fill="#3F2E26"/>
+  <rect x="164" y="256" width="72" height="96" rx="14" fill="#3F2E26"/>
+  <!-- Steel lugs & crown -->
+  <rect x="276" y="186" width="16" height="28" rx="5" fill="#94A3B8"/>
+  <!-- Watch case -->
+  <circle cx="200" cy="200" r="82" fill="#CBD5E1"/>
+  <circle cx="200" cy="200" r="74" fill="#0F172A"/>
+  <circle cx="200" cy="200" r="66" fill="#1E293B"/>
+  <!-- Hour markers -->
+  <rect x="198" y="142" width="4" height="12" rx="2" fill="#F8FAFC"/>
+  <rect x="198" y="246" width="4" height="12" rx="2" fill="#F8FAFC"/>
+  <rect x="142" y="198" width="12" height="4" rx="2" fill="#F8FAFC"/>
+  <rect x="246" y="198" width="12" height="4" rx="2" fill="#F8FAFC"/>
+  <!-- Hands -->
+  <path d="M200 200L200 158" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M200 200L234 218" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M200 200L174 226" stroke="#BE123C" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="200" cy="200" r="5" fill="#BE123C"/>
+</svg>

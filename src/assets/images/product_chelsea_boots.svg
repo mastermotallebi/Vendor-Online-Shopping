@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F5F6F8"/>
+  <ellipse cx="206" cy="336" rx="126" ry="15" fill="#CBD5E1" fill-opacity="0.55"/>
+  <!-- Back Boot -->
+  <path d="M132 108H212L218 228C226 246 254 256 286 266C300 270 308 282 308 296H118V122C118 114 124 108 132 108Z" fill="#27272A"/>
+  <!-- Front Boot -->
+  <path d="M150 124H232L238 242C246 262 278 274 314 284C328 288 338 300 338 314H134V140C134 131 141 124 150 124Z" fill="#3F2E26"/>
+  <!-- Elastic side gusset -->
+  <path d="M174 146C174 138 180 132 188 132H206C214 132 220 138 220 146V218C220 226 214 232 206 232H188C180 232 174 226 174 218V146Z" fill="#18181B"/>
+  <!-- Lugged sole & heel -->
+  <path d="M132 308H338V324C338 329 334 332 328 332H136C133 332 132 330 132 327V308Z" fill="#0F172A"/>
+  <rect x="132" y="308" width="58" height="26" rx="4" fill="#09090B"/>
+  <!-- Pull tab -->
+  <path d="M154 108H168V126H154V108Z" fill="#991B1B"/>
+</svg>

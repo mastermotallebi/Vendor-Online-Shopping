@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F5F6F8"/>
+  <ellipse cx="200" cy="348" rx="108" ry="14" fill="#CBD5E1" fill-opacity="0.55"/>
+  <!-- Hood back -->
+  <path d="M150 96C150 66 172 52 200 52C228 52 250 66 250 96L242 124H158L150 96Z" fill="#1E293B"/>
+  <!-- Main sweatshirt body & sleeves -->
+  <path d="M148 106L84 146L66 248L108 256L122 184V322C122 330 128 336 136 336H264C272 336 278 330 278 322V184L292 256L334 248L316 146L252 106C236 122 220 128 200 128C180 128 164 122 148 106Z" fill="#334155"/>
+  <!-- Hood collar rim -->
+  <path d="M152 104C166 126 184 134 200 134C216 134 234 126 248 104C236 82 220 74 200 74C180 74 164 82 152 104Z" fill="#0F172A"/>
+  <!-- Drawstrings -->
+  <path d="M186 124V170M214 124V170" stroke="#E2E8F0" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="186" cy="173" r="3" fill="#CBD5E1"/>
+  <circle cx="214" cy="173" r="3" fill="#CBD5E1"/>
+  <!-- Kangaroo pocket -->
+  <path d="M148 232H252L264 294H136L148 232Z" fill="#1E293B"/>
+  <!-- Hem & cuffs -->
+  <rect x="122" y="316" width="156" height="20" rx="6" fill="#1E293B"/>
+  <rect x="66" y="242" width="42" height="14" rx="5" transform="rotate(10 66 242)" fill="#1E293B"/>
+  <rect x="292" y="249" width="42" height="14" rx="5" transform="rotate(-10 292 249)" fill="#1E293B"/>
+</svg>
